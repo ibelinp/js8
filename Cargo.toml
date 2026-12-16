@@ -1,0 +1,16 @@
+[package]
+name = "js8"
+version = "0.1.0"
+edition = "2021"
+description = "JS8 message layer: turns JS8 frames into callsigns, commands and text, and back"
+license = "MIT"
+publish = false
+
+[dependencies]
+# The radio layer (audio <-> 12-character frames) lives in the ft8 crate.
+ft8 = { git = "https://github.com/ibelinp/ft8", branch = "main" }
+# The message patterns use look-ahead and look-behind, as in JS8Call.
+fancy-regex = "0.14"
+
+[dev-dependencies]
+serde_json = "1"
