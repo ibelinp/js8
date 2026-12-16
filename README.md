@@ -5,6 +5,9 @@ by [JS8Call](https://github.com/js8call/js8call), from audio to readable
 messages and back. It builds for macOS, iOS and WebAssembly. This is an
 independent project, not affiliated with JS8Call.
 
+It is shared as is, in case it is useful to someone. There is no support, but
+you are free to copy it and change it.
+
 ## What JS8 is, and what this does
 
 JS8 is a keyboard-to-keyboard mode built on FT8's signal: the same 8-tone
@@ -60,7 +63,7 @@ five JS8Call stations (they heard it at −12 to +01 dB), and all five replies
 decoded. So sending and receiving both work with real JS8Call stations.
 
 **Still to do:** a side-by-side comparison with JS8Call on the same off-air
-audio, to confirm it hears the same weak stations. Reports are welcome.
+audio, to confirm it hears the same weak stations.
 
 ## For developers
 
